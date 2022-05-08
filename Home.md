@@ -2,10 +2,10 @@
 
 ### Integrantes:
 
-Lizeth Carolina López <br>
-Erik Daniel Bernal <br>
-Jeyson Andrés Vega <br>
-Zaray Viviana Rey <br>
+- Lizeth Carolina López (lc.lopezs12@uniandes.edu.co)
+- Erik Daniel Bernal (ed.bernalc1@uniandes.edu.co)
+- Jeyson Andrés Vega (ja.vegar1@uniandes.edu.co)
+- Zaray Viviana Rey (z.rey@uniandes.edu.co)
 
 <br>
 
