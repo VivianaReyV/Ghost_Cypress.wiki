@@ -14,3 +14,6 @@
 
 #### Video de pruebas: <br>
 [Video pruebas e2e cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_vegar1_uniandes_edu_co/ERu5hNEFmfdLk_xXuegauGwBoT1i-PpR_aYI283GeTTN6Q?e=4xT5ac)
+
+## Repositorio de Kraken 
+https://github.com/ErikBernal94/GhostTestingKraken
