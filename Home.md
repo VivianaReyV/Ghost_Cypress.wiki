@@ -12,6 +12,9 @@
 #### Los pros y contras de cypress se encuentran en la siguiente página: <br>
 [PROS y CONTRAS de Cypress](PROS_y_CONTRAS_de_Cypress)
 
+#### Los pros y contras de resemble se encuentran en la siguiente página: <br>
+[PROS y CONTRAS de Resemble](PROS_y_CONTRAS_de_Resemble)
+
 #### Video de pruebas: <br>
 [Video pruebas e2e cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_vegar1_uniandes_edu_co/ERu5hNEFmfdLk_xXuegauGwBoT1i-PpR_aYI283GeTTN6Q?e=4xT5ac)
 
